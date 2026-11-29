@@ -13,7 +13,6 @@ I develop statistical methods and reproducible computational tools, with an emph
 | Project | Focus |
 | --- | --- |
 | [calibcheck](https://github.com/hurcheson/calibcheck) · [Documentation](https://hurcheson.github.io/calibcheck/) | R software for calibration-weight feasibility diagnostics and certificates. |
-| [Monte Carlo portfolio-risk prototype](https://github.com/hurcheson/quant-var-risk-engine) | Python/Streamlit demonstration of portfolio simulation and tail-risk metrics using synthetic data; not a production system. |
 | [Statistical reliability research archive](https://github.com/hurcheson/real-world-statistical-reliability) | Parked methodological investigation with documented reproducibility limits. |
 
 ### Research and publications
