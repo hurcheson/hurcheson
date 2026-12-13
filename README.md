@@ -6,7 +6,7 @@ M.S. student in Applied Statistics and Data Science and Graduate Teaching Assist
 
 [Portfolio](https://hurcheson.vercel.app/) · [Résumé](https://hurcheson.vercel.app/resume.html) · [ORCID](https://orcid.org/0009-0009-7453-4471) · [LinkedIn](https://www.linkedin.com/in/hurcheson-ofori-96a99719a/)
 
-I develop statistical methods and reproducible computational tools, with an emphasis on uncertainty, model evaluation, and evidence.
+I develop statistical software and study infectious disease models. I maintain [calibcheck](https://hurcheson.github.io/calibcheck/), an open-source R package that checks whether calibration weights can meet specified targets.
 
 ### Selected public work
 
@@ -17,8 +17,8 @@ I develop statistical methods and reproducible computational tools, with an emph
 
 ### Research and publications
 
-- [Mathematical Modeling of Rift Valley Fever Treatment Strategies: A Comparative Analysis of SEIR and SEITR Frameworks](https://hurcheson.vercel.app/research/rvf.html) — E. L. Asiedu, D. A. Arhinful and H. A. Ofori, *Far East Journal of Mathematical Sciences*, 144(1), January 2027 (publisher-listed forthcoming article; DOI: 10.17654/70961138).
-- [Theta Cycles](https://hurcheson.vercel.app/research/theta-cycles.html) — first-author manuscript in experimental number theory; submitted, not yet accepted.
+- [Mathematical Modeling of Rift Valley Fever Treatment Strategies: A Comparative Analysis of SEIR and SEITR Frameworks](https://hurcheson.vercel.app/research/rvf.html) — E. L. Asiedu, D. A. Arhinful and H. A. Ofori, *Far East Journal of Mathematical Sciences*, 144(1), January 2027. [Published online November 19, 2026](https://doi.org/10.17654/70961138).
+- [Theta Cycles](https://hurcheson.vercel.app/research/theta-cycles.html) — first-author manuscript in experimental number theory; submitted October 4, 2026.
 - [calibcheck research software](https://hurcheson.vercel.app/research/calibcheck.html) — independent feasibility diagnostics for calibration weights.
 
 ### Research interests
