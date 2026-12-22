@@ -12,7 +12,7 @@ I develop statistical software and study infectious disease models. I maintain [
 
 | Project | Focus |
 | --- | --- |
-| [calibcheck](https://github.com/hurcheson/calibcheck) · [Documentation](https://hurcheson.github.io/calibcheck/) | Calibration-weight feasibility diagnostics and certificates. [CRAN DOI](https://doi.org/10.32614/CRAN.package.calibcheck). |
+| [calibcheck](https://github.com/hurcheson/calibcheck) · [Documentation](https://hurcheson.github.io/calibcheck/) | Calibration-weight feasibility diagnostics and certificates. [DOI 10.32614/CRAN.package.calibcheck](https://cran.r-project.org/package=calibcheck). |
 | [Statistical reliability research archive](https://github.com/hurcheson/real-world-statistical-reliability) | Parked methodological investigation with documented reproducibility limits. |
 
 ### Research and publications
