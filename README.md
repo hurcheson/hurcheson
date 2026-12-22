@@ -6,13 +6,13 @@ M.S. student in Applied Statistics and Data Science and Graduate Teaching Assist
 
 [Portfolio](https://hurcheson.vercel.app/) · [Résumé](https://hurcheson.vercel.app/resume.html) · [ORCID](https://orcid.org/0009-0009-7453-4471) · [LinkedIn](https://www.linkedin.com/in/hurcheson-ofori-96a99719a/)
 
-I develop statistical software and study infectious disease models. I maintain [calibcheck](https://hurcheson.github.io/calibcheck/), an open-source R package that checks whether calibration weights can meet specified targets.
+I develop statistical software and study infectious disease models. I maintain [calibcheck](https://hurcheson.github.io/calibcheck/), an [R package on CRAN](https://cran.r-project.org/package=calibcheck) that checks whether calibration weights can meet specified targets.
 
 ### Selected public work
 
 | Project | Focus |
 | --- | --- |
-| [calibcheck](https://github.com/hurcheson/calibcheck) · [Documentation](https://hurcheson.github.io/calibcheck/) | R software for calibration-weight feasibility diagnostics and certificates. |
+| [calibcheck](https://github.com/hurcheson/calibcheck) · [Documentation](https://hurcheson.github.io/calibcheck/) | Calibration-weight feasibility diagnostics and certificates. [CRAN DOI](https://doi.org/10.32614/CRAN.package.calibcheck). |
 | [Statistical reliability research archive](https://github.com/hurcheson/real-world-statistical-reliability) | Parked methodological investigation with documented reproducibility limits. |
 
 ### Research and publications
